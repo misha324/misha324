@@ -1,39 +1,50 @@
 # Misha Talib
 
-### Frontend Developer | React Developer
+### Full Stack Developer | React.js | JavaScript | Python
 
-BSIT student and aspiring Frontend Developer based in Lahore, Pakistan.
+I’m a passionate Full Stack Developer and BSIT student at the University of Management and Technology (UMT), Lahore, Pakistan.
 
-I build modern, responsive, and user-focused web applications using React and JavaScript. I am focused on writing clean code, improving my frontend development skills, and building practical projects.
+I enjoy building responsive, user-friendly web applications and developing solutions that combine frontend and backend technologies. I’m continuously learning new technologies and improving my problem-solving and development skills.
 
-## Technical Skills
+### 💻 Technical Skills
+**Frontend Development**
+HTML5
+CSS3
+JavaScript
+React.js
+Redux Toolkit
+Responsive Web Design
 
-* HTML5
-* CSS3
-* JavaScript
-* React
-* Redux Toolkit
-* React Router
-* Vite
-* Git & GitHub
-* LocalStorage
+**Backend Development**
+Python
+REST APIs
+Backend Fundamentals
 
-## Featured Project
+**Database**
+SQLite
+Database Management
 
-### TaskFlow Todo
+**Tools & Technologies**
 
-A modern productivity Todo application built with React and Redux Toolkit.
+Git & GitHub
+VS Code
+Postman
+Canva
+### 🚀 Projects
+**TaskFlow Todo:** React-based task management application with Redux Toolkit and Local Storage.
+**Flutter Applications:** Mobile application development.
+**AI-Based Applications:** Exploring AI-powered solutions and practical implementations.
 
-**Key Features**
-
-* Todo CRUD functionality
-* Search, filtering, and sorting
-* Categories, priorities, and due dates
-* Dark mode
-* English and Urdu language support
-* Responsive design
-* LocalStorage data persistence
-
+### 🌱 Currently Learning
+Advanced React.js
+Full Stack Web Development
+Backend Development
+API Integration
+Database Design
+### 🎯 Goals
+Build scalable and practical web applications.
+Strengthen my full-stack development skills.
+Explore modern technologies and AI integration.
 **Live Demo:** https://taskflow-todo-beta.vercel.app
 
 **Repository:** https://github.com/misha324/taskflow-todo
@@ -47,8 +58,7 @@ A modern productivity Todo application built with React and Redux Toolkit.
 * Building production-ready web applications
 
 ## Career Objective
-
-To grow as a Frontend Developer and contribute to building clean, accessible, responsive, and scalable web applications.
+To pursue a career as a Full Stack Developer where I can apply my programming skills, technical knowledge, and problem-solving abilities to develop efficient, scalable, and user-friendly applications. I aim to continuously learn modern technologies, gain practical industry experience, and contribute to innovative software development projects.
 
 ## Contact
 
