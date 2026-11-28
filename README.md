@@ -8,43 +8,43 @@ I enjoy building responsive, user-friendly web applications and developing solut
 
 ### 💻 Technical Skills
 **Frontend Development**
-*HTML5
-*CSS3
-*JavaScript
-*React.js
-*Redux Toolkit
-*Responsive Web Design
+* HTML5
+* CSS3
+* JavaScript
+* React.js
+* Redux Toolkit
+* Responsive Web Design
 
 **Backend Development**
-*Python
-*REST APIs
-*Backend Fundamentals
+* Python
+* REST APIs
+* Backend Fundamentals
 
 **Database**
-SQLite
-Database Management
+* SQLite
+* Database Management
 
 **Tools & Technologies**
 
-*Git & GitHub
-*VS Code
-*Postman
-*Canva
+* Git & GitHub
+* VS Code
+* Postman
+* Canva
 ### 🚀 Projects
 **TaskFlow Todo:** React-based task management application with Redux Toolkit and Local Storage.
 **Flutter Applications:** Mobile application development.
 **AI-Based Applications:** Exploring AI-powered solutions and practical implementations.
 
 ### 🌱 Currently Learning
-*Advanced React.js
-*Full Stack Web Development
-*Backend Development
-*API Integration
-*Database Design
+* Advanced React.js
+* Full Stack Web Development
+* Backend Development
+* API Integration
+* Database Design
 ### 🎯 Goals
-*Build scalable and practical web applications.
-*Strengthen my full-stack development skills.
-*Explore modern technologies and AI integration.
+* Build scalable and practical web applications.
+* Strengthen my full-stack development skills.
+* Explore modern technologies and AI integration.
 **Live Demo:** https://taskflow-todo-beta.vercel.app
 
 **Repository:** https://github.com/misha324/taskflow-todo
